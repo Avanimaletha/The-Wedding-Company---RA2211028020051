@@ -2,14 +2,13 @@ interface OptionButtonProps {
   option: string
   isSelected: boolean
   onClick: () => void
-  questionNumber: number
+  questionNumber?: number
 }
 
 export default function OptionButton({
   option,
   isSelected,
   onClick,
-  questionNumber,
 }: OptionButtonProps) {
   return (
     <button
